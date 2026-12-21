@@ -114,24 +114,19 @@ html,body{overflow-x:hidden}
 
 <section class="sorteo" aria-labelledby="sorteo-t">
   <span class="tag-s">SORTEO DE NAVIDAD</span>
-  <h3 id="sorteo-t">GANA UNA <span>CLASE PRÁCTICA</span></h3>
-  <p>De coche o de moto. Hay dos sorteos: uno para quien se apunte antes del 23 de diciembre y otro para quien ya es alumno.</p>
+  <h3 id="sorteo-t">¡YA TENEMOS <span>GANADORES!</span></h3>
+  <p>Gracias a todos por participar. Cada ganador se lleva una clase práctica de coche o de moto:</p>
   <ol class="pasos">
-    <li><b>1</b><span>Síguenos en Instagram: <strong>@autoescuelapandora</strong></span></li>
-    <li><b>2</b><span>Comenta el reel del sorteo etiquetando a un amigo que quiera sacarse el carnet</span></li>
+    <!-- CAMBIAR: usuarios de Instagram de los ganadores -->
+    <li><b>1</b><span>Sorteo de nuevos alumnos: <strong>@GANADOR_NUEVOS</strong></span></li>
+    <li><b>2</b><span>Sorteo de alumnos: <strong>@GANADOR_ALUMNOS</strong></span></li>
   </ol>
-  <div class="cuenta" id="cuenta" aria-live="polite">
-    <div><strong id="c-d">--</strong><small>DÍAS</small></div>
-    <div><strong id="c-h">--</strong><small>HORAS</small></div>
-    <div><strong id="c-m">--</strong><small>MIN</small></div>
-  </div>
-  <p id="c-txt" style="text-align:center;font-size:13.5px;margin:-4px 0 14px">Hasta el 23 de diciembre a las 12:00 · Sorteo en directo a las 18:00</p>
+  <p style="font-size:13.5px">Os escribimos por mensaje directo y por WhatsApp. Tenéis hasta el 30 de diciembre para aceptar el premio; si no, pasa al suplente.</p>
   <div class="acc">
-    <!-- CAMBIAR: pega aquí el enlace del reel del sorteo -->
-    <a class="p1" href="https://www.instagram.com/reel/Dgad82ohhiO/">Participar</a>
+    <a class="p1" href="https://www.instagram.com/autoescuelapandora/">Ver en Instagram</a>
     <a class="p2" href="sorteo.html">Ver las bases</a>
   </div>
-  <p class="fine">¿Aún no eres alumno? Apúntate antes del 23 y entras. Instagram no patrocina ni administra este sorteo.</p>
+  <p class="fine">¡Feliz Navidad! Instagram no patrocina ni administra este sorteo.</p>
 </section>
 <a class="regalo" href="https://wa.me/34666999295?text=Hola%2C%20me%20interesa%20la%20bolsa%20de%20regalo%20de%20Navidad%20de%20Pandora.">
   <span class="ico" aria-hidden="true">🎁</span>
@@ -177,18 +172,5 @@ html,body{overflow-x:hidden}
 <footer>Autoescuela Pandora · Autoescuela familiar desde 2010<br>El Puerto de Santa María</footer>
 </div>
 
-<script>
-(function(){
-  var fin=Date.parse('2026-12-23T12:00:00+01:00');
-  var d=document.getElementById('c-d'),h=document.getElementById('c-h'),m=document.getElementById('c-m'),t=document.getElementById('c-txt'),c=document.getElementById('cuenta');
-  function pad(n){return n<10?'0'+n:''+n}
-  function tick(){
-    var r=fin-Date.now();
-    if(r<=0){c.hidden=true;t.textContent='Participación cerrada · Sorteo en directo el 23 de diciembre a las 18:00 en Instagram';return}
-    d.textContent=Math.floor(r/864e5);h.textContent=pad(Math.floor(r/36e5)%24);m.textContent=pad(Math.floor(r/6e4)%60);
-  }
-  tick();setInterval(tick,30000);
-})();
-</script>
 </body>
 </html>
